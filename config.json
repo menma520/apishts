@@ -1,10 +1,10 @@
 {
   "workspace": "web",
-  "domain": "https://hans-excel-simply-san.trycloudflare.com",
-  "url": "https://hans-excel-simply-san.trycloudflare.com",
-  "baseUrl": "https://hans-excel-simply-san.trycloudflare.com",
+  "domain": "https://actress-email-challenges-tracked.trycloudflare.com",
+  "url": "https://actress-email-challenges-tracked.trycloudflare.com",
+  "baseUrl": "https://actress-email-challenges-tracked.trycloudflare.com",
   "tunnel_type": "cloudflared-quick",
-  "local_port": 8065,
-  "updated_at": "2026-11-27T05:49:04+0800",
-  "updated_ts": 1795729744
+  "local_port": 8066,
+  "updated_at": "2026-11-27T06:34:29+0800",
+  "updated_ts": 1795732469
 }
