@@ -1,10 +1,10 @@
 {
   "workspace": "web",
-  "domain": "https://quebec-shorts-branches-driver.trycloudflare.com",
-  "url": "https://quebec-shorts-branches-driver.trycloudflare.com",
-  "baseUrl": "https://quebec-shorts-branches-driver.trycloudflare.com",
+  "domain": "https://core-quiet-infections-retrieval.trycloudflare.com",
+  "url": "https://core-quiet-infections-retrieval.trycloudflare.com",
+  "baseUrl": "https://core-quiet-infections-retrieval.trycloudflare.com",
   "tunnel_type": "cloudflared-quick",
   "local_port": 8068,
-  "updated_at": "2026-11-28T03:19:29+0800",
-  "updated_ts": 1795807169
+  "updated_at": "2026-11-28T03:22:53+0800",
+  "updated_ts": 1795807373
 }
