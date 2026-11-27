@@ -1,10 +1,10 @@
 {
   "workspace": "web",
-  "domain": "https://truth-wheat-period-aruba.trycloudflare.com",
-  "url": "https://truth-wheat-period-aruba.trycloudflare.com",
-  "baseUrl": "https://truth-wheat-period-aruba.trycloudflare.com",
+  "domain": "https://integration-landscapes-bali-louisville.trycloudflare.com",
+  "url": "https://integration-landscapes-bali-louisville.trycloudflare.com",
+  "baseUrl": "https://integration-landscapes-bali-louisville.trycloudflare.com",
   "tunnel_type": "cloudflared-quick",
   "local_port": 8068,
-  "updated_at": "2026-11-28T00:03:20+0800",
-  "updated_ts": 1795795400
+  "updated_at": "2026-11-28T01:28:05+0800",
+  "updated_ts": 1795800485
 }
