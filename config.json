@@ -1,10 +1,10 @@
 {
   "workspace": "web",
-  "domain": "https://gourmet-lan-res-carroll.trycloudflare.com",
-  "url": "https://gourmet-lan-res-carroll.trycloudflare.com",
-  "baseUrl": "https://gourmet-lan-res-carroll.trycloudflare.com",
+  "domain": "https://hawk-donated-aging-nokia.trycloudflare.com",
+  "url": "https://hawk-donated-aging-nokia.trycloudflare.com",
+  "baseUrl": "https://hawk-donated-aging-nokia.trycloudflare.com",
   "tunnel_type": "cloudflared-quick",
   "local_port": 8068,
-  "updated_at": "2026-11-28T03:49:27+0800",
-  "updated_ts": 1795808967
+  "updated_at": "2026-11-28T03:53:57+0800",
+  "updated_ts": 1795809237
 }
