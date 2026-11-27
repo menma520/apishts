@@ -1,10 +1,10 @@
 {
   "workspace": "web",
-  "domain": "https://protocols-consumption-burst-britney.trycloudflare.com",
-  "url": "https://protocols-consumption-burst-britney.trycloudflare.com",
-  "baseUrl": "https://protocols-consumption-burst-britney.trycloudflare.com",
+  "domain": "https://partners-guides-pupils-donated.trycloudflare.com",
+  "url": "https://partners-guides-pupils-donated.trycloudflare.com",
+  "baseUrl": "https://partners-guides-pupils-donated.trycloudflare.com",
   "tunnel_type": "cloudflared-quick",
   "local_port": 8068,
-  "updated_at": "2026-11-28T02:51:09+0800",
-  "updated_ts": 1795805469
+  "updated_at": "2026-11-28T03:07:18+0800",
+  "updated_ts": 1795806438
 }
