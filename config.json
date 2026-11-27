@@ -1,10 +1,10 @@
 {
   "workspace": "web",
-  "domain": "https://brandon-defined-foto-drain.trycloudflare.com",
-  "url": "https://brandon-defined-foto-drain.trycloudflare.com",
-  "baseUrl": "https://brandon-defined-foto-drain.trycloudflare.com",
+  "domain": "https://encountered-trials-casual-pickup.trycloudflare.com",
+  "url": "https://encountered-trials-casual-pickup.trycloudflare.com",
+  "baseUrl": "https://encountered-trials-casual-pickup.trycloudflare.com",
   "tunnel_type": "cloudflared-quick",
   "local_port": 8066,
-  "updated_at": "2026-11-27T15:14:55+0800",
-  "updated_ts": 1795763695
+  "updated_at": "2026-11-27T15:18:38+0800",
+  "updated_ts": 1795763918
 }
