@@ -1,10 +1,10 @@
 {
   "workspace": "web",
-  "domain": "https://hawk-donated-aging-nokia.trycloudflare.com",
-  "url": "https://hawk-donated-aging-nokia.trycloudflare.com",
-  "baseUrl": "https://hawk-donated-aging-nokia.trycloudflare.com",
+  "domain": "https://webcast-metallica-almost-offshore.trycloudflare.com",
+  "url": "https://webcast-metallica-almost-offshore.trycloudflare.com",
+  "baseUrl": "https://webcast-metallica-almost-offshore.trycloudflare.com",
   "tunnel_type": "cloudflared-quick",
   "local_port": 8068,
-  "updated_at": "2026-11-28T03:53:57+0800",
-  "updated_ts": 1795809237
+  "updated_at": "2026-11-28T03:55:53+0800",
+  "updated_ts": 1795809353
 }
