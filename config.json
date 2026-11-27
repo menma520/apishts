@@ -1,10 +1,10 @@
 {
   "workspace": "web",
-  "domain": "https://ate-produce-laid-owned.trycloudflare.com",
-  "url": "https://ate-produce-laid-owned.trycloudflare.com",
-  "baseUrl": "https://ate-produce-laid-owned.trycloudflare.com",
+  "domain": "https://materials-mtv-adventures-partition.trycloudflare.com",
+  "url": "https://materials-mtv-adventures-partition.trycloudflare.com",
+  "baseUrl": "https://materials-mtv-adventures-partition.trycloudflare.com",
   "tunnel_type": "cloudflared-quick",
   "local_port": 8068,
-  "updated_at": "2026-11-28T03:29:45+0800",
-  "updated_ts": 1795807785
+  "updated_at": "2026-11-28T03:34:26+0800",
+  "updated_ts": 1795808066
 }
