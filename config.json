@@ -1,10 +1,10 @@
 {
   "workspace": "web",
-  "domain": "https://integration-landscapes-bali-louisville.trycloudflare.com",
-  "url": "https://integration-landscapes-bali-louisville.trycloudflare.com",
-  "baseUrl": "https://integration-landscapes-bali-louisville.trycloudflare.com",
+  "domain": "https://polar-communication-journalists-prepaid.trycloudflare.com",
+  "url": "https://polar-communication-journalists-prepaid.trycloudflare.com",
+  "baseUrl": "https://polar-communication-journalists-prepaid.trycloudflare.com",
   "tunnel_type": "cloudflared-quick",
   "local_port": 8068,
-  "updated_at": "2026-11-28T01:28:05+0800",
-  "updated_ts": 1795800485
+  "updated_at": "2026-11-28T02:21:03+0800",
+  "updated_ts": 1795803663
 }
