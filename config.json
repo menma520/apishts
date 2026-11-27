@@ -1,10 +1,10 @@
 {
   "workspace": "web",
-  "domain": "https://polar-communication-journalists-prepaid.trycloudflare.com",
-  "url": "https://polar-communication-journalists-prepaid.trycloudflare.com",
-  "baseUrl": "https://polar-communication-journalists-prepaid.trycloudflare.com",
+  "domain": "https://playstation-creation-transcripts-apart.trycloudflare.com",
+  "url": "https://playstation-creation-transcripts-apart.trycloudflare.com",
+  "baseUrl": "https://playstation-creation-transcripts-apart.trycloudflare.com",
   "tunnel_type": "cloudflared-quick",
   "local_port": 8068,
-  "updated_at": "2026-11-28T02:21:03+0800",
-  "updated_ts": 1795803663
+  "updated_at": "2026-11-28T02:45:30+0800",
+  "updated_ts": 1795805130
 }
