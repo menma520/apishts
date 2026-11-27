@@ -1,10 +1,10 @@
 {
   "workspace": "web",
-  "domain": "https://conducted-magazine-minds-marathon.trycloudflare.com",
-  "url": "https://conducted-magazine-minds-marathon.trycloudflare.com",
-  "baseUrl": "https://conducted-magazine-minds-marathon.trycloudflare.com",
+  "domain": "https://truth-wheat-period-aruba.trycloudflare.com",
+  "url": "https://truth-wheat-period-aruba.trycloudflare.com",
+  "baseUrl": "https://truth-wheat-period-aruba.trycloudflare.com",
   "tunnel_type": "cloudflared-quick",
   "local_port": 8068,
-  "updated_at": "2026-11-27T21:53:06+0800",
-  "updated_ts": 1795787586
+  "updated_at": "2026-11-28T00:03:20+0800",
+  "updated_ts": 1795795400
 }
