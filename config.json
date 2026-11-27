@@ -1,10 +1,10 @@
 {
   "workspace": "web",
-  "domain": "https://encountered-trials-casual-pickup.trycloudflare.com",
-  "url": "https://encountered-trials-casual-pickup.trycloudflare.com",
-  "baseUrl": "https://encountered-trials-casual-pickup.trycloudflare.com",
+  "domain": "https://hitting-enough-min-unknown.trycloudflare.com",
+  "url": "https://hitting-enough-min-unknown.trycloudflare.com",
+  "baseUrl": "https://hitting-enough-min-unknown.trycloudflare.com",
   "tunnel_type": "cloudflared-quick",
-  "local_port": 8066,
-  "updated_at": "2026-11-27T15:18:38+0800",
-  "updated_ts": 1795763918
+  "local_port": 8068,
+  "updated_at": "2026-11-27T21:15:36+0800",
+  "updated_ts": 1795785336
 }
