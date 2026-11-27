@@ -1,10 +1,10 @@
 {
   "workspace": "web",
-  "domain": "https://webcast-metallica-almost-offshore.trycloudflare.com",
-  "url": "https://webcast-metallica-almost-offshore.trycloudflare.com",
-  "baseUrl": "https://webcast-metallica-almost-offshore.trycloudflare.com",
+  "domain": "https://mix-revisions-myself-tuition.trycloudflare.com",
+  "url": "https://mix-revisions-myself-tuition.trycloudflare.com",
+  "baseUrl": "https://mix-revisions-myself-tuition.trycloudflare.com",
   "tunnel_type": "cloudflared-quick",
   "local_port": 8068,
-  "updated_at": "2026-11-28T03:55:53+0800",
-  "updated_ts": 1795809353
+  "updated_at": "2026-11-28T04:16:08+0800",
+  "updated_ts": 1795810568
 }
