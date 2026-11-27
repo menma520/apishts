@@ -1,10 +1,10 @@
 {
   "workspace": "web",
-  "domain": "https://hitting-enough-min-unknown.trycloudflare.com",
-  "url": "https://hitting-enough-min-unknown.trycloudflare.com",
-  "baseUrl": "https://hitting-enough-min-unknown.trycloudflare.com",
+  "domain": "https://hold-joke-examples-taxation.trycloudflare.com",
+  "url": "https://hold-joke-examples-taxation.trycloudflare.com",
+  "baseUrl": "https://hold-joke-examples-taxation.trycloudflare.com",
   "tunnel_type": "cloudflared-quick",
   "local_port": 8068,
-  "updated_at": "2026-11-27T21:15:36+0800",
-  "updated_ts": 1795785336
+  "updated_at": "2026-11-27T21:21:03+0800",
+  "updated_ts": 1795785663
 }
