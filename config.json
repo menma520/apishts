@@ -1,10 +1,10 @@
 {
   "workspace": "web",
-  "domain": "https://humor-little-step-savings.trycloudflare.com",
-  "url": "https://humor-little-step-savings.trycloudflare.com",
-  "baseUrl": "https://humor-little-step-savings.trycloudflare.com",
+  "domain": "https://encountered-shelf-viewing-needle.trycloudflare.com",
+  "url": "https://encountered-shelf-viewing-needle.trycloudflare.com",
+  "baseUrl": "https://encountered-shelf-viewing-needle.trycloudflare.com",
   "tunnel_type": "cloudflared-quick",
-  "local_port": 8068,
-  "updated_at": "2026-11-28T04:49:30+0800",
-  "updated_ts": 1795812570
+  "local_port": 8069,
+  "updated_at": "2026-11-28T05:17:28+0800",
+  "updated_ts": 1795814248
 }
