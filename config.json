@@ -1,10 +1,10 @@
 {
   "workspace": "web",
-  "domain": "https://partners-guides-pupils-donated.trycloudflare.com",
-  "url": "https://partners-guides-pupils-donated.trycloudflare.com",
-  "baseUrl": "https://partners-guides-pupils-donated.trycloudflare.com",
+  "domain": "https://quebec-shorts-branches-driver.trycloudflare.com",
+  "url": "https://quebec-shorts-branches-driver.trycloudflare.com",
+  "baseUrl": "https://quebec-shorts-branches-driver.trycloudflare.com",
   "tunnel_type": "cloudflared-quick",
   "local_port": 8068,
-  "updated_at": "2026-11-28T03:07:18+0800",
-  "updated_ts": 1795806438
+  "updated_at": "2026-11-28T03:19:29+0800",
+  "updated_ts": 1795807169
 }
