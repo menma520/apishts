@@ -1,10 +1,10 @@
 {
   "workspace": "web",
-  "domain": "https://materials-mtv-adventures-partition.trycloudflare.com",
-  "url": "https://materials-mtv-adventures-partition.trycloudflare.com",
-  "baseUrl": "https://materials-mtv-adventures-partition.trycloudflare.com",
+  "domain": "https://gourmet-lan-res-carroll.trycloudflare.com",
+  "url": "https://gourmet-lan-res-carroll.trycloudflare.com",
+  "baseUrl": "https://gourmet-lan-res-carroll.trycloudflare.com",
   "tunnel_type": "cloudflared-quick",
   "local_port": 8068,
-  "updated_at": "2026-11-28T03:34:26+0800",
-  "updated_ts": 1795808066
+  "updated_at": "2026-11-28T03:49:27+0800",
+  "updated_ts": 1795808967
 }
