@@ -1,10 +1,10 @@
 {
   "workspace": "web",
-  "domain": "https://core-quiet-infections-retrieval.trycloudflare.com",
-  "url": "https://core-quiet-infections-retrieval.trycloudflare.com",
-  "baseUrl": "https://core-quiet-infections-retrieval.trycloudflare.com",
+  "domain": "https://separate-mount-concentrations-mag.trycloudflare.com",
+  "url": "https://separate-mount-concentrations-mag.trycloudflare.com",
+  "baseUrl": "https://separate-mount-concentrations-mag.trycloudflare.com",
   "tunnel_type": "cloudflared-quick",
   "local_port": 8068,
-  "updated_at": "2026-11-28T03:22:53+0800",
-  "updated_ts": 1795807373
+  "updated_at": "2026-11-28T03:26:29+0800",
+  "updated_ts": 1795807589
 }
