@@ -1,10 +1,10 @@
 {
   "workspace": "web",
-  "domain": "https://studios-operation-manufactured-occasionally.trycloudflare.com",
-  "url": "https://studios-operation-manufactured-occasionally.trycloudflare.com",
-  "baseUrl": "https://studios-operation-manufactured-occasionally.trycloudflare.com",
+  "domain": "https://tongue-vernon-proposals-remainder.trycloudflare.com",
+  "url": "https://tongue-vernon-proposals-remainder.trycloudflare.com",
+  "baseUrl": "https://tongue-vernon-proposals-remainder.trycloudflare.com",
   "tunnel_type": "cloudflared-quick",
   "local_port": 8068,
-  "updated_at": "2026-11-27T21:40:12+0800",
-  "updated_ts": 1795786812
+  "updated_at": "2026-11-27T21:46:55+0800",
+  "updated_ts": 1795787215
 }
