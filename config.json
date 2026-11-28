@@ -1,10 +1,10 @@
 {
   "workspace": "web",
-  "domain": "https://euros-qty-brake-picture.trycloudflare.com",
-  "url": "https://euros-qty-brake-picture.trycloudflare.com",
-  "baseUrl": "https://euros-qty-brake-picture.trycloudflare.com",
+  "domain": "https://doc-wallace-keno-bus.trycloudflare.com",
+  "url": "https://doc-wallace-keno-bus.trycloudflare.com",
+  "baseUrl": "https://doc-wallace-keno-bus.trycloudflare.com",
   "tunnel_type": "cloudflared-quick",
   "local_port": 8070,
-  "updated_at": "2026-11-28T18:16:39+0800",
-  "updated_ts": 1795860999
+  "updated_at": "2026-11-28T18:21:03+0800",
+  "updated_ts": 1795861263
 }
