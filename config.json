@@ -1,10 +1,10 @@
 {
   "workspace": "web",
-  "domain": "https://tile-four-lead-speak.trycloudflare.com",
-  "url": "https://tile-four-lead-speak.trycloudflare.com",
-  "baseUrl": "https://tile-four-lead-speak.trycloudflare.com",
+  "domain": "https://stan-imagination-ware-shut.trycloudflare.com",
+  "url": "https://stan-imagination-ware-shut.trycloudflare.com",
+  "baseUrl": "https://stan-imagination-ware-shut.trycloudflare.com",
   "tunnel_type": "cloudflared-quick",
-  "local_port": 8069,
-  "updated_at": "2026-11-28T17:53:31+0800",
-  "updated_ts": 1795859611
+  "local_port": 8070,
+  "updated_at": "2026-11-28T17:54:22+0800",
+  "updated_ts": 1795859662
 }
