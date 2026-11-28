@@ -1,10 +1,10 @@
 {
   "workspace": "web",
-  "domain": "https://encountered-shelf-viewing-needle.trycloudflare.com",
-  "url": "https://encountered-shelf-viewing-needle.trycloudflare.com",
-  "baseUrl": "https://encountered-shelf-viewing-needle.trycloudflare.com",
+  "domain": "https://mpegs-relatively-tomorrow-computer.trycloudflare.com",
+  "url": "https://mpegs-relatively-tomorrow-computer.trycloudflare.com",
+  "baseUrl": "https://mpegs-relatively-tomorrow-computer.trycloudflare.com",
   "tunnel_type": "cloudflared-quick",
   "local_port": 8069,
-  "updated_at": "2026-11-28T05:17:28+0800",
-  "updated_ts": 1795814248
+  "updated_at": "2026-11-28T17:23:03+0800",
+  "updated_ts": 1795857783
 }
