@@ -1,10 +1,10 @@
 {
   "workspace": "web",
-  "domain": "https://mouse-tramadol-kay-fired.trycloudflare.com",
-  "url": "https://mouse-tramadol-kay-fired.trycloudflare.com",
-  "baseUrl": "https://mouse-tramadol-kay-fired.trycloudflare.com",
+  "domain": "https://alfred-retail-alexander-double.trycloudflare.com",
+  "url": "https://alfred-retail-alexander-double.trycloudflare.com",
+  "baseUrl": "https://alfred-retail-alexander-double.trycloudflare.com",
   "tunnel_type": "cloudflared-quick",
   "local_port": 8070,
-  "updated_at": "2026-11-28T18:26:53+0800",
-  "updated_ts": 1795861613
+  "updated_at": "2026-11-29T02:07:58+0800",
+  "updated_ts": 1795889278
 }
