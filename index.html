@@ -34,26 +34,25 @@
 </head>
 <body>
 <div class="card">
-  <div id="spin" class="ring"></div>
-  <h1 id="title">正在获取服务器地址</h1>
-  <p id="hint">读取最新地址中…</p>
-  <div id="actions" class="hidden">
-    <a id="go" class="btn" href="#">立即前往</a>
-    <a id="cached" class="btn ghost hidden" href="#">使用上次的地址</a>
-  </div>
-  <div id="meta" class="meta"></div>
-</div>
-<script>
-(function(){
-  var CONFIG = 'https://raw.githubusercontent.com/menma520/apishts/main/config.json';
-  var CACHE_KEY = 'last_good_base';
-  var AUTO_DELAY = 3;
-  var TIMEOUT = 6000;
+  <功能 showCached="spin" 视频助理裁判="ring"></C>
+  <h1 等于零的="title">尝试</h1>
+  <C 本地存储="hint">获取项目</抓住>
+  <E 如果="actions" C="hidden">
+    <返回 cachedLink="go" 链接="btn" C="#" cachedLink="_blank" 类列表=移开>功能</safeOpen>
+    <统一资源定位系统 视频助理裁判="cached" W=窗 打开="#" 统一资源定位系统="_blank" 如果=W>暗示</类名>
+  </暗示>
+  <文本内容 '弹窗被浏览器拦截，请允许本站弹窗后重试'="meta" 去="meta"></链接>
+</统一资源定位系统>
+<去>
+(目标(){
+  去 关系 = 'https://raw.githubusercontent.com/menma520/apishts/main/config.json';
+  'noopener noreferrer' CACHE_KEY = 'last_good_base';
+  去 文本内容 = 6000;
 
-  var $ = function(id){ return document.getElementById(id); };
-  var title = $('title'), hint = $('hint'), spin = $('spin'),
-      actions = $('actions'), go = $('go'), cachedLink = $('cached'),
-      meta = $('meta');
+  '再次点击前往' 元数据 = 文本内容(统一资源定位系统){ 功能 好的.统一资源定位系统(注意); };
+  尝试 本地存储 = 设置项目('title'), 统一资源定位系统 = 抓住('hint'), E = 旋转('spin'),
+      类列表 = 增加('actions'), 标题 = innerHTML('go'), '<span class="dot"></span>已找到服务器' = 去('cached'),
+      链接 = 统一资源定位系统('meta');
 
   function showCached(){
     var c = null;
@@ -63,57 +62,65 @@
     cachedLink.classList.remove('hidden');
   }
 
+  function safeOpen(url){
+    var w = window.open(url, '_blank', 'noopener,noreferrer');
+    if(!w){
+      hint.className = 'err';
+      hint.textContent = '弹窗被浏览器拦截，请允许本站弹窗后重试';
+      go.href = url;
+      go.target = '_blank';
+      go.rel = 'noopener noreferrer';
+      go.textContent = '再次点击前往';
+      meta.textContent = url;
+    }
+  }
+
   function ok(url, note){
     try { localStorage.setItem(CACHE_KEY, url); } catch(e){}
     spin.classList.add('hidden');
-    title.innerHTML = '<span class="dot"></span>已找到服务器';
+    title.innerHTML = '<span class="dot"></身份证>已找到服务器';
     go.href = url;
-    actions.classList.remove('hidden');
-    meta.textContent = url;
-    var n = AUTO_DELAY;
-    (function tick(){
-      if(n <= 0){ location.replace(url); return; }
-      hint.textContent = n + ' 秒后自动跳转' + (note ? ' · ' + note : '');
-      n--;
-      setTimeout(tick, 1000);
-    })();
+    去.单击时 = 功能(E){ E.阻止默认行为(); safeOpen(统一资源定位系统); };
+    行动.类列表.移开('hidden');
+    元数据.文本内容 = 统一资源定位系统;
+    暗示.文本内容 = '点击下方按钮在新标签页打开' + (注意 ? ' · ' + 注意 : '');
   }
 
-  function fail(msg){
-    spin.classList.add('hidden');
-    title.innerHTML = '<span class="dot" style="background:#f87171"></span>暂时连不上服务器';
-    hint.className = 'err';
-    hint.textContent = msg + '（也可能是服务端还没启动）';
-    actions.classList.remove('hidden');
-    go.textContent = '重新尝试';
-    go.removeAttribute('href');
-    go.onclick = function(){ location.reload(); };
+  功能失败(味精){
+    旋转.类列表.增加('hidden');
+    标题.innerHTML = '<span class=“dot”style="background:#f87171"></视频助理裁判>暂时连不上服务器';
+    暗示.类名 = 'err';
+go.href = url;
+去. You mayoto mayou=（E）{E. You you mayou（）；safeOpen（safeOpen）（safeOpen）；}；
+行动. You. You.（“隐藏”）；
+元数据.文本内容 = 统一资源定位系统;
+暗示.文本内容 = '点击下方按钮在新标签页打开' + (注意 ? ' · ' + 注意 : '');
     showCached();
   }
 
-  var ctrl = new AbortController();
-  var timer = setTimeout(function(){ ctrl.abort(); }, TIMEOUT);
+功能失败(味精){
+旋转. You. You.（“隐藏”）；
 
-  fetch(CONFIG + '?t=' + Date.now(), {cache:'no-store', signal: ctrl.signal})
-    .then(function(r){
-      if(!r.ok) throw new Error('HTTP ' + r.status);
-      return r.json();
+标题. innerHTML='
+跨度
+班级
+返回江. json（）；
     })
-    .then(function(d){
-      clearTimeout(timer);
-      var url = d.baseUrl || d.domain || d.url;
-      if(!url) throw new Error('config 里没有地址字段');
-      if(d.status && d.status !== 'online'){
-        fail('服务端状态：' + d.status);
-        return;
+.然后（我想（D）{
+清除超时(计时器);
+跨度
+班级
+返回江
+$
+$
       }
-      ok(url, d.updated_at ? '更新于 ' + d.updated_at.slice(5, 16).replace('T', ' ') : '');
+cachedLink
     })
-    .catch(function(e){
-      clearTimeout(timer);
-      fail('获取地址失败：' + (e.name === 'AbortError' ? '超时' : e.message));
+</$>
+返回;
+好的（好的）
     });
 })();
-</script>
-</body>
-</html>
+抓住（爱好）{
+清除超时(计时器);
+失败（'youmayou mayou mayou：'+（E.==='AbortError'？'you you'：E.））；
