@@ -1,10 +1,10 @@
 {
   "workspace": "web",
-  "domain": "https://stan-imagination-ware-shut.trycloudflare.com",
-  "url": "https://stan-imagination-ware-shut.trycloudflare.com",
-  "baseUrl": "https://stan-imagination-ware-shut.trycloudflare.com",
+  "domain": "https://hunting-communications-encyclopedia-editorials.trycloudflare.com",
+  "url": "https://hunting-communications-encyclopedia-editorials.trycloudflare.com",
+  "baseUrl": "https://hunting-communications-encyclopedia-editorials.trycloudflare.com",
   "tunnel_type": "cloudflared-quick",
   "local_port": 8070,
-  "updated_at": "2026-11-28T17:54:22+0800",
-  "updated_ts": 1795859662
+  "updated_at": "2026-11-28T18:03:21+0800",
+  "updated_ts": 1795860201
 }
