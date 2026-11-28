@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>正在前往 · 音频转码器</title>
+<style>
+  :root{color-scheme:dark}
+  *{box-sizing:border-box}
+  body{margin:0;min-height:100vh;display:grid;place-items:center;
+       background:#0b0d12;color:#e8eaf0;
+       font:15px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}
+  .card{width:min(92vw,420px);padding:28px 24px;border-radius:16px;
+        background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);
+        text-align:center}
+  h1{margin:0 0 6px;font-size:17px;font-weight:600}
+  p{margin:0 0 18px;color:#9aa3b2;font-size:13px}
+  .dot{display:inline-block;width:8px;height:8px;border-radius:50%;
+       background:#4ade80;margin-right:6px}
+  .ring{width:34px;height:34px;margin:0 auto 16px;
+        border:3px solid rgba(255,255,255,.12);border-top-color:#60a5fa;
+        border-radius:50%;animation:spin .9s linear infinite}
+  @keyframes spin{to{transform:rotate(360deg)}}
+  .btn{display:block;width:100%;padding:11px;border-radius:10px;border:0;
+       background:#3b82f6;color:#fff;font:inherit;font-weight:600;
+       cursor:pointer;text-decoration:none}
+  .btn.ghost{background:transparent;border:1px solid rgba(255,255,255,.16);
+       color:#c9d1e0;margin-top:8px}
+  .err{color:#f87171}
+  .meta{margin-top:14px;font-size:12px;color:#6b7280;word-break:break-all}
+  .hidden{display:none!important}
+</style>
+</head>
+<body>
+<div class="card">
+  <div id="spin" class="ring"></div>
+  <h1 id="title">正在获取服务器地址</h1>
+  <p id="hint">读取最新地址中…</p>
+  <div id="actions" class="hidden">
+    <a id="go" class="btn" href="#">立即前往</a>
+    <a id="cached" class="btn ghost hidden" href="#">使用上次的地址</a>
+  </div>
+  <div id="meta" class="meta"></div>
+</div>
+<script>
+(function(){
+  var CONFIG = 'https://raw.githubusercontent.com/menma520/apishts/main/config.json';
+  var CACHE_KEY = 'last_good_base';
+  var AUTO_DELAY = 3;
+  var TIMEOUT = 6000;
+
+  var $ = function(id){ return document.getElementById(id); };
+  var title = $('title'), hint = $('hint'), spin = $('spin'),
+      actions = $('actions'), go = $('go'), cachedLink = $('cached'),
+      meta = $('meta');
+
+  function showCached(){
+    var c = null;
+    try { c = localStorage.getItem(CACHE_KEY); } catch(e){}
+    if(!c) return;
+    cachedLink.href = c;
+    cachedLink.classList.remove('hidden');
+  }
+
+  function ok(url, note){
+    try { localStorage.setItem(CACHE_KEY, url); } catch(e){}
+    spin.classList.add('hidden');
+    title.innerHTML = '<span class="dot"></span>已找到服务器';
+    go.href = url;
+    actions.classList.remove('hidden');
+    meta.textContent = url;
+    var n = AUTO_DELAY;
+    (function tick(){
+      if(n <= 0){ location.replace(url); return; }
+      hint.textContent = n + ' 秒后自动跳转' + (note ? ' · ' + note : '');
+      n--;
+      setTimeout(tick, 1000);
+    })();
+  }
+
+  function fail(msg){
+    spin.classList.add('hidden');
+    title.innerHTML = '<span class="dot" style="background:#f87171"></span>暂时连不上服务器';
+    hint.className = 'err';
+    hint.textContent = msg + '（也可能是服务端还没启动）';
+    actions.classList.remove('hidden');
+    go.textContent = '重新尝试';
+    go.removeAttribute('href');
+    go.onclick = function(){ location.reload(); };
+    showCached();
+  }
+
+  var ctrl = new AbortController();
+  var timer = setTimeout(function(){ ctrl.abort(); }, TIMEOUT);
+
+  fetch(CONFIG + '?t=' + Date.now(), {cache:'no-store', signal: ctrl.signal})
+    .then(function(r){
+      if(!r.ok) throw new Error('HTTP ' + r.status);
+      return r.json();
+    })
+    .then(function(d){
+      clearTimeout(timer);
+      var url = d.baseUrl || d.domain || d.url;
+      if(!url) throw new Error('config 里没有地址字段');
+      if(d.status && d.status !== 'online'){
+        fail('服务端状态：' + d.status);
+        return;
+      }
+      ok(url, d.updated_at ? '更新于 ' + d.updated_at.slice(5, 16).replace('T', ' ') : '');
+    })
+    .catch(function(e){
+      clearTimeout(timer);
+      fail('获取地址失败：' + (e.name === 'AbortError' ? '超时' : e.message));
+    });
+})();
+</script>
+</body>
+</html>
