@@ -1,10 +1,10 @@
 {
   "workspace": "web",
-  "domain": "https://hunting-communications-encyclopedia-editorials.trycloudflare.com",
-  "url": "https://hunting-communications-encyclopedia-editorials.trycloudflare.com",
-  "baseUrl": "https://hunting-communications-encyclopedia-editorials.trycloudflare.com",
+  "domain": "https://euros-qty-brake-picture.trycloudflare.com",
+  "url": "https://euros-qty-brake-picture.trycloudflare.com",
+  "baseUrl": "https://euros-qty-brake-picture.trycloudflare.com",
   "tunnel_type": "cloudflared-quick",
   "local_port": 8070,
-  "updated_at": "2026-11-28T18:03:21+0800",
-  "updated_ts": 1795860201
+  "updated_at": "2026-11-28T18:16:39+0800",
+  "updated_ts": 1795860999
 }
