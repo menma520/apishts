@@ -1,10 +1,10 @@
 {
   "workspace": "web",
-  "domain": "https://degrees-nutten-purchasing-accordingly.trycloudflare.com",
-  "url": "https://degrees-nutten-purchasing-accordingly.trycloudflare.com",
-  "baseUrl": "https://degrees-nutten-purchasing-accordingly.trycloudflare.com",
+  "domain": "https://marilyn-hughes-amber-submit.trycloudflare.com",
+  "url": "https://marilyn-hughes-amber-submit.trycloudflare.com",
+  "baseUrl": "https://marilyn-hughes-amber-submit.trycloudflare.com",
   "tunnel_type": "cloudflared-quick",
   "local_port": 8072,
-  "updated_at": "2026-11-30T00:05:50+0800",
-  "updated_ts": 1795968350
+  "updated_at": "2026-11-30T00:36:29+0800",
+  "updated_ts": 1795970189
 }
