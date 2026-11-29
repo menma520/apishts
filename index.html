@@ -1,126 +1,220 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
 <title>正在前往 · 音频转码器</title>
 <style>
-  :root{color-scheme:dark}
-  *{box-sizing:border-box}
-  body{margin:0;min-height:100vh;display:grid;place-items:center;
-       background:#0b0d12;color:#e8eaf0;
-       font:15px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}
-  .card{width:min(92vw,420px);padding:28px 24px;border-radius:16px;
-        background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);
-        text-align:center}
-  h1{margin:0 0 6px;font-size:17px;font-weight:600}
-  p{margin:0 0 18px;color:#9aa3b2;font-size:13px}
-  .dot{display:inline-block;width:8px;height:8px;border-radius:50%;
-       background:#4ade80;margin-right:6px}
-  .ring{width:34px;height:34px;margin:0 auto 16px;
-        border:3px solid rgba(255,255,255,.12);border-top-color:#60a5fa;
-        border-radius:50%;animation:spin .9s linear infinite}
-  @keyframes spin{to{transform:rotate(360deg)}}
-  .btn{display:block;width:100%;padding:11px;border-radius:10px;border:0;
-       background:#3b82f6;color:#fff;font:inherit;font-weight:600;
-       cursor:pointer;text-decoration:none}
-  .btn.ghost{background:transparent;border:1px solid rgba(255,255,255,.16);
-       color:#c9d1e0;margin-top:8px}
-  .err{color:#f87171}
-  .meta{margin-top:14px;font-size:12px;color:#6b7280;word-break:break-all}
-  .hidden{display:none!important}
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: #0b0d12; color: #e8eaf0; font: 15px/1.6 system-ui, -apple-system, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif; }
+  .card { width: min(92vw, 440px); padding: 28px 24px; border-radius: 16px; background: rgba(255,255,255,.05); border: 1px solid rgba(255,255,255,.1); text-align: center; }
+  h1 { margin: 0 0 6px; font-size: 17px; font-weight: 600; }
+  p { margin: 0 0 16px; color: #9aa3b2; font-size: 13px; }
+  .dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: #4ade80; margin-right: 6px; }
+  .dot.bad { background: #f87171; }
+  .ring { width: 34px; height: 34px; margin: 0 auto 16px; border: 3px solid rgba(255,255,255,.12); border-top-color: #60a5fa; border-radius: 50%; animation: spin .9s linear infinite; }
+  @keyframes spin { to { transform: rotate(360deg); } }
+  .btn { display: block; width: 100%; padding: 11px; border-radius: 10px; border: 0; background: #3b82f6; color: #fff; font: inherit; font-weight: 600; cursor: pointer; text-decoration: none; }
+  .btn.ghost { background: transparent; border: 1px solid rgba(255,255,255,.16); color: #c9d1e0; margin-top: 8px; }
+  .btn:disabled { opacity: .55; cursor: default; }
+  .err { color: #f87171; }
+  .meta { margin-top: 12px; font-size: 12px; color: #6b7280; word-break: break-all; }
+  .note { margin: 14px 0 0; font-size: 11px; color: #6b7280; }
+  .hidden { display: none !important; }
+  .actions { margin-top: 4px; }
 </style>
 </head>
 <body>
-<div class="card">
-  <功能 showCached="spin" 视频助理裁判="ring"></C>
-  <h1 等于零的="title">尝试</h1>
-  <C 本地存储="hint">获取项目</抓住>
-  <E 如果="actions" C="hidden">
-    <返回 cachedLink="go" 链接="btn" C="#" cachedLink="_blank" 类列表=移开>功能</safeOpen>
-    <统一资源定位系统 视频助理裁判="cached" W=窗 打开="#" 统一资源定位系统="_blank" 如果=W>暗示</类名>
-  </暗示>
-  <文本内容 '弹窗被浏览器拦截，请允许本站弹窗后重试'="meta" 去="meta"></链接>
-</统一资源定位系统>
-<去>
-(目标(){
-  去 关系 = 'https://raw.githubusercontent.com/menma520/apishts/main/config.json';
-  'noopener noreferrer' CACHE_KEY = 'last_good_base';
-  去 文本内容 = 6000;
+<main class="card">
+  <div class="ring" id="ring"></div>
+  <h1 id="title">正在获取服务器地址</h1>
+  <p id="hint">读取固定入口配置中</p>
+  <div id="meta" class="meta"></div>
+  <div id="actions" class="actions hidden">
+    <a id="go" class="btn" href="#" target="_blank" rel="noopener noreferrer">进入网站</a>
+    <button id="copy" class="btn ghost" type="button">复制链接</button>
+  </div>
+  <button id="retry" class="btn ghost hidden" type="button">重新检测</button>
+  <p class="note">入口地址固定；服务器隧道变化时由后台自动更新配置，无需改这个页面。</p>
+</main>
+<script>
+(function () {
+  var CONFIG_URL = './config.json';
+  var CACHE_KEY = 'apishts_last_good_v2';
+  var OLD_CACHE_KEY = 'last_good_base';
+  var DEFAULT_ALLOW = ['.trycloudflare.com'];
+  var state = { url: '', updated: '', source: '', timer: null };
 
-  '再次点击前往' 元数据 = 文本内容(统一资源定位系统){ 功能 好的.统一资源定位系统(注意); };
-  尝试 本地存储 = 设置项目('title'), 统一资源定位系统 = 抓住('hint'), E = 旋转('spin'),
-      类列表 = 增加('actions'), 标题 = innerHTML('go'), '<span class="dot"></span>已找到服务器' = 去('cached'),
-      链接 = 统一资源定位系统('meta');
+  var ring = document.getElementById('ring');
+  var title = document.getElementById('title');
+  var hint = document.getElementById('hint');
+  var meta = document.getElementById('meta');
+  var actions = document.getElementById('actions');
+  var go = document.getElementById('go');
+  var copy = document.getElementById('copy');
+  var retry = document.getElementById('retry');
 
-  function showCached(){
-    var c = null;
-    try { c = localStorage.getItem(CACHE_KEY); } catch(e){}
-    if(!c) return;
-    cachedLink.href = c;
-    cachedLink.classList.remove('hidden');
-  }
-
-  function safeOpen(url){
-    var w = window.open(url, '_blank', 'noopener,noreferrer');
-    if(!w){
-      hint.className = 'err';
-      hint.textContent = '弹窗被浏览器拦截，请允许本站弹窗后重试';
-      go.href = url;
-      go.target = '_blank';
-      go.rel = 'noopener noreferrer';
-      go.textContent = '再次点击前往';
-      meta.textContent = url;
+  function validUrl(raw, data) {
+    if (!raw) return null;
+    try {
+      var u = new URL(String(raw).trim());
+      if (u.protocol !== 'https:') return null;
+      if (u.username || u.password) return null;
+      var host = u.hostname.toLowerCase();
+      var allow = (data && Array.isArray(data.allowed_hosts) && data.allowed_hosts.length)
+        ? data.allowed_hosts
+        : DEFAULT_ALLOW;
+      var ok = false;
+      for (var i = 0; i < allow.length; i++) {
+        var rule = String(allow[i] || '').toLowerCase();
+        if (!rule) continue;
+        if (rule.charAt(0) === '.') {
+          if (host.length > rule.length && host.slice(-rule.length) === rule) { ok = true; break; }
+        } else if (host === rule) { ok = true; break; }
+      }
+      if (!ok) return null;
+      return u.href.replace(/\/+$/, '');
+    } catch (e) {
+      return null;
     }
   }
 
-  function ok(url, note){
-    try { localStorage.setItem(CACHE_KEY, url); } catch(e){}
-    spin.classList.add('hidden');
-    title.innerHTML = '<span class="dot"></身份证>已找到服务器';
-    go.href = url;
-    去.单击时 = 功能(E){ E.阻止默认行为(); safeOpen(统一资源定位系统); };
-    行动.类列表.移开('hidden');
-    元数据.文本内容 = 统一资源定位系统;
-    暗示.文本内容 = '点击下方按钮在新标签页打开' + (注意 ? ' · ' + 注意 : '');
+  function candidates(data) {
+    var list = [];
+    if (!data) return list;
+    [data.url, data.baseUrl, data.domain].forEach(function (x) { if (x) list.push(x); });
+    if (Array.isArray(data.urls)) data.urls.forEach(function (x) { if (x) list.push(x); });
+    return list;
   }
 
-  功能失败(味精){
-    旋转.类列表.增加('hidden');
-    标题.innerHTML = '<span class=“dot”style="background:#f87171"></视频助理裁判>暂时连不上服务器';
-    暗示.类名 = 'err';
-go.href = url;
-去. You mayoto mayou=（E）{E. You you mayou（）；safeOpen（safeOpen）（safeOpen）；}；
-行动. You. You.（“隐藏”）；
-元数据.文本内容 = 统一资源定位系统;
-暗示.文本内容 = '点击下方按钮在新标签页打开' + (注意 ? ' · ' + 注意 : '');
-    showCached();
-  }
-
-功能失败(味精){
-旋转. You. You.（“隐藏”）；
-
-标题. innerHTML='
-跨度
-班级
-返回江. json（）；
-    })
-.然后（我想（D）{
-清除超时(计时器);
-跨度
-班级
-返回江
-$
-$
+  function readCache() {
+    try {
+      var raw = localStorage.getItem(CACHE_KEY);
+      if (raw) {
+        var d = JSON.parse(raw);
+        if (d && d.url && Date.now() - (d.at || 0) < 7 * 86400000) return d;
       }
-cachedLink
-    })
-</$>
-返回;
-好的（好的）
+      var old = localStorage.getItem(OLD_CACHE_KEY);
+      if (old) return { url: old, at: 0, updated: '' };
+    } catch (e) {}
+    return null;
+  }
+
+  function saveCache(url, updated) {
+    try { localStorage.setItem(CACHE_KEY, JSON.stringify({ url: url, updated: updated || '', at: Date.now() })); } catch (e) {}
+  }
+
+  function showFound(url, source, updated) {
+    state.url = url;
+    state.source = source;
+    state.updated = updated || '';
+    ring.classList.add('hidden');
+    title.innerHTML = '<span class="dot"></span>已找到服务器';
+    hint.textContent = source === 'cache' ? '配置读取失败，使用上次可用地址' : '点击下方按钮进入网站';
+    hint.className = source === 'cache' ? '' : '';
+    meta.textContent = url + (updated ? '\n配置更新时间：' + updated : '');
+    go.href = url;
+    actions.classList.remove('hidden');
+    retry.classList.add('hidden');
+    copy.textContent = '复制链接';
+  }
+
+  function showError(message, cached) {
+    ring.classList.add('hidden');
+    title.innerHTML = '<span class="dot bad"></span>暂时连不上服务器';
+    hint.textContent = message || '配置读取失败';
+    hint.className = 'err';
+    retry.classList.remove('hidden');
+    if (cached && cached.url) {
+      showFound(cached.url, 'cache', cached.updated || '');
+      hint.textContent = '配置读取失败，已回退到上次可用地址';
+      hint.className = '';
+    } else {
+      actions.classList.add('hidden');
+    }
+  }
+
+  function fetchConfig() {
+    var ctrl = new AbortController();
+    var timer = setTimeout(function () { ctrl.abort(); }, 6000);
+    return fetch(CONFIG_URL + '?t=' + Date.now(), { cache: 'no-store', signal: ctrl.signal })
+      .then(function (res) {
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        return res.json();
+      })
+      .then(function (data) {
+        clearTimeout(timer);
+        var list = candidates(data);
+        for (var i = 0; i < list.length; i++) {
+          var u = validUrl(list[i], data);
+          if (u) return { url: u, updated: data.updated_at || data.updated || '' };
+        }
+        throw new Error('配置里没有可用的 https 地址');
+      })
+      .catch(function (e) {
+        clearTimeout(timer);
+        throw e;
+      });
+  }
+
+  function load() {
+    var cached = readCache();
+    ring.classList.remove('hidden');
+    title.textContent = '正在获取服务器地址';
+    hint.className = '';
+    hint.textContent = '读取固定入口配置中';
+    meta.textContent = '';
+    actions.classList.add('hidden');
+    retry.classList.add('hidden');
+    if (cached && cached.url) {
+      showFound(cached.url, 'cache', cached.updated || '');
+      hint.textContent = '正在检查最新地址…';
+    }
+    fetchConfig().then(function (r) {
+      saveCache(r.url, r.updated);
+      showFound(r.url, 'config', r.updated);
+    }).catch(function (e) {
+      showError(e && e.message ? ('读取配置失败：' + e.message) : '读取配置失败', cached);
     });
+  }
+
+  go.addEventListener('click', function (e) {
+    if (!state.url) { e.preventDefault(); return; }
+    e.preventDefault();
+    var w = window.open(state.url, '_blank', 'noopener,noreferrer');
+    if (!w) {
+      hint.className = 'err';
+      hint.textContent = '浏览器拦截了新窗口，请允许弹窗，或点“复制链接”手动打开';
+      go.textContent = '再次尝试打开';
+    }
+  });
+
+  copy.addEventListener('click', function () {
+    if (!state.url) return;
+    var done = function () { copy.textContent = '已复制'; setTimeout(function () { copy.textContent = '复制链接'; }, 1500); };
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(state.url).then(done).catch(function () { fallbackCopy(); });
+    } else {
+      fallbackCopy();
+    }
+    function fallbackCopy() {
+      var ta = document.createElement('textarea');
+      ta.value = state.url;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); done(); } catch (e) {}
+      document.body.removeChild(ta);
+    }
+  });
+
+  retry.addEventListener('click', load);
+  load();
 })();
-抓住（爱好）{
-清除超时(计时器);
-失败（'youmayou mayou mayou：'+（E.==='AbortError'？'you you'：E.））；
+</script>
+</body>
+</html>
