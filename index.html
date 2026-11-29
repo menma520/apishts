@@ -182,13 +182,14 @@
   }
 
   go.addEventListener('click', function (e) {
-    if (!state.url) { e.preventDefault(); return; }
     e.preventDefault();
-    var w = window.open(state.url, '_blank', 'noopener,noreferrer');
-    if (!w) {
+    if (!state.url) return;
+    // 同标签跳转：APK WebView / 手机浏览器不会把它当弹窗拦截
+    try {
+      location.assign(state.url);
+    } catch (err) {
       hint.className = 'err';
-      hint.textContent = '浏览器拦截了新窗口，请允许弹窗，或点“复制链接”手动打开';
-      go.textContent = '再次尝试打开';
+      hint.textContent = '跳转失败，请点“复制链接”手动打开';
     }
   });
 
