@@ -1,10 +1,10 @@
 {
   "workspace": "web",
-  "domain": "https://clocks-became-syndication-contract.trycloudflare.com",
-  "url": "https://clocks-became-syndication-contract.trycloudflare.com",
-  "baseUrl": "https://clocks-became-syndication-contract.trycloudflare.com",
+  "domain": "https://florists-between-commentary-tune.trycloudflare.com",
+  "url": "https://florists-between-commentary-tune.trycloudflare.com",
+  "baseUrl": "https://florists-between-commentary-tune.trycloudflare.com",
   "tunnel_type": "cloudflared-quick",
   "local_port": 8071,
-  "updated_at": "2026-11-29T19:24:18+0800",
-  "updated_ts": 1795951458
+  "updated_at": "2026-11-29T19:24:27+0800",
+  "updated_ts": 1795951467
 }
