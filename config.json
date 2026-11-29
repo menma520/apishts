@@ -1,10 +1,10 @@
 {
   "workspace": "web",
-  "domain": "https://smell-scripting-isp-keys.trycloudflare.com",
-  "url": "https://smell-scripting-isp-keys.trycloudflare.com",
-  "baseUrl": "https://smell-scripting-isp-keys.trycloudflare.com",
+  "domain": "https://clocks-became-syndication-contract.trycloudflare.com",
+  "url": "https://clocks-became-syndication-contract.trycloudflare.com",
+  "baseUrl": "https://clocks-became-syndication-contract.trycloudflare.com",
   "tunnel_type": "cloudflared-quick",
   "local_port": 8071,
-  "updated_at": "2026-11-29T18:59:24+0800",
-  "updated_ts": 1795949964
+  "updated_at": "2026-11-29T19:13:11+0800",
+  "updated_ts": 1795950791
 }
