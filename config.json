@@ -1,10 +1,10 @@
 {
   "workspace": "web",
-  "domain": "https://judicial-sticky-crm-charity.trycloudflare.com",
-  "url": "https://judicial-sticky-crm-charity.trycloudflare.com",
-  "baseUrl": "https://judicial-sticky-crm-charity.trycloudflare.com",
+  "domain": "https://design-monthly-increasingly-replaced.trycloudflare.com",
+  "url": "https://design-monthly-increasingly-replaced.trycloudflare.com",
+  "baseUrl": "https://design-monthly-increasingly-replaced.trycloudflare.com",
   "tunnel_type": "cloudflared-quick",
   "local_port": 8072,
-  "updated_at": "2026-11-29T20:08:32+0800",
-  "updated_ts": 1795954112
+  "updated_at": "2026-11-29T22:54:34+0800",
+  "updated_ts": 1795964074
 }
