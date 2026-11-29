@@ -1,10 +1,10 @@
 {
   "workspace": "web",
-  "domain": "https://came-vocabulary-airport-spiritual.trycloudflare.com",
-  "url": "https://came-vocabulary-airport-spiritual.trycloudflare.com",
-  "baseUrl": "https://came-vocabulary-airport-spiritual.trycloudflare.com",
+  "domain": "https://agreed-kelly-tolerance-holiday.trycloudflare.com",
+  "url": "https://agreed-kelly-tolerance-holiday.trycloudflare.com",
+  "baseUrl": "https://agreed-kelly-tolerance-holiday.trycloudflare.com",
   "tunnel_type": "cloudflared-quick",
   "local_port": 8071,
-  "updated_at": "2026-11-29T18:56:35+0800",
-  "updated_ts": 1795949795
+  "updated_at": "2026-11-29T18:56:50+0800",
+  "updated_ts": 1795949810
 }
