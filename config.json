@@ -1,10 +1,10 @@
 {
   "workspace": "web",
-  "domain": "https://alfred-retail-alexander-double.trycloudflare.com",
-  "url": "https://alfred-retail-alexander-double.trycloudflare.com",
-  "baseUrl": "https://alfred-retail-alexander-double.trycloudflare.com",
+  "domain": "https://came-vocabulary-airport-spiritual.trycloudflare.com",
+  "url": "https://came-vocabulary-airport-spiritual.trycloudflare.com",
+  "baseUrl": "https://came-vocabulary-airport-spiritual.trycloudflare.com",
   "tunnel_type": "cloudflared-quick",
-  "local_port": 8070,
-  "updated_at": "2026-11-29T02:07:58+0800",
-  "updated_ts": 1795889278
+  "local_port": 8071,
+  "updated_at": "2026-11-29T18:56:35+0800",
+  "updated_ts": 1795949795
 }
