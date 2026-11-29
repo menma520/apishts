@@ -1,10 +1,10 @@
 {
   "workspace": "web",
-  "domain": "https://design-monthly-increasingly-replaced.trycloudflare.com",
-  "url": "https://design-monthly-increasingly-replaced.trycloudflare.com",
-  "baseUrl": "https://design-monthly-increasingly-replaced.trycloudflare.com",
+  "domain": "https://sandwich-margin-openings-vip.trycloudflare.com",
+  "url": "https://sandwich-margin-openings-vip.trycloudflare.com",
+  "baseUrl": "https://sandwich-margin-openings-vip.trycloudflare.com",
   "tunnel_type": "cloudflared-quick",
   "local_port": 8072,
-  "updated_at": "2026-11-29T22:54:34+0800",
-  "updated_ts": 1795964074
+  "updated_at": "2026-11-29T22:59:14+0800",
+  "updated_ts": 1795964354
 }
