@@ -1,10 +1,10 @@
 {
   "workspace": "web",
-  "domain": "https://api.trycloudflare.com",
-  "url": "https://api.trycloudflare.com",
-  "baseUrl": "https://api.trycloudflare.com",
+  "domain": "https://counseling-valid-lou-railroad.trycloudflare.com",
+  "url": "https://counseling-valid-lou-railroad.trycloudflare.com",
+  "baseUrl": "https://counseling-valid-lou-railroad.trycloudflare.com",
   "tunnel_type": "cloudflared-quick",
   "local_port": 8073,
-  "updated_at": "2026-11-30T14:33:43+0800",
-  "updated_ts": 1796020423
+  "updated_at": "2026-11-30T14:34:01+0800",
+  "updated_ts": 1796020441
 }
