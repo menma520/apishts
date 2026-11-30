@@ -1,10 +1,10 @@
 {
   "workspace": "web",
-  "domain": "https://ruth-clinical-fall-pdt.trycloudflare.com",
-  "url": "https://ruth-clinical-fall-pdt.trycloudflare.com",
-  "baseUrl": "https://ruth-clinical-fall-pdt.trycloudflare.com",
+  "domain": "https://valued-formats-cooperation-nature.trycloudflare.com",
+  "url": "https://valued-formats-cooperation-nature.trycloudflare.com",
+  "baseUrl": "https://valued-formats-cooperation-nature.trycloudflare.com",
   "tunnel_type": "cloudflared-quick",
   "local_port": 8073,
-  "updated_at": "2026-11-30T16:18:14+0800",
-  "updated_ts": 1796026694
+  "updated_at": "2026-11-30T16:43:47+0800",
+  "updated_ts": 1796028227
 }
