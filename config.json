@@ -1,10 +1,10 @@
 {
   "workspace": "web",
-  "domain": "https://anyway-acrobat-distributions-gibraltar.trycloudflare.com",
-  "url": "https://anyway-acrobat-distributions-gibraltar.trycloudflare.com",
-  "baseUrl": "https://anyway-acrobat-distributions-gibraltar.trycloudflare.com",
+  "domain": "https://alfred-pour-practitioner-rubber.trycloudflare.com",
+  "url": "https://alfred-pour-practitioner-rubber.trycloudflare.com",
+  "baseUrl": "https://alfred-pour-practitioner-rubber.trycloudflare.com",
   "tunnel_type": "cloudflared-quick",
   "local_port": 8073,
-  "updated_at": "2026-11-30T14:34:51+0800",
-  "updated_ts": 1796020491
+  "updated_at": "2026-11-30T14:39:58+0800",
+  "updated_ts": 1796020798
 }
