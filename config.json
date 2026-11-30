@@ -1,10 +1,10 @@
 {
   "workspace": "web",
-  "domain": "https://need-handled-sacramento-soil.trycloudflare.com",
-  "url": "https://need-handled-sacramento-soil.trycloudflare.com",
-  "baseUrl": "https://need-handled-sacramento-soil.trycloudflare.com",
+  "domain": "https://ruth-clinical-fall-pdt.trycloudflare.com",
+  "url": "https://ruth-clinical-fall-pdt.trycloudflare.com",
+  "baseUrl": "https://ruth-clinical-fall-pdt.trycloudflare.com",
   "tunnel_type": "cloudflared-quick",
   "local_port": 8073,
-  "updated_at": "2026-11-30T15:06:26+0800",
-  "updated_ts": 1796022386
+  "updated_at": "2026-11-30T16:18:14+0800",
+  "updated_ts": 1796026694
 }
