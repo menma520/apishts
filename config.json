@@ -1,10 +1,10 @@
 {
   "workspace": "web",
-  "domain": "https://called-mail-generates-underwear.trycloudflare.com",
-  "url": "https://called-mail-generates-underwear.trycloudflare.com",
-  "baseUrl": "https://called-mail-generates-underwear.trycloudflare.com",
+  "domain": "https://icq-amendments-seventh-physical.trycloudflare.com",
+  "url": "https://icq-amendments-seventh-physical.trycloudflare.com",
+  "baseUrl": "https://icq-amendments-seventh-physical.trycloudflare.com",
   "tunnel_type": "cloudflared-quick",
   "local_port": 8073,
-  "updated_at": "2026-11-30T22:32:01+0800",
-  "updated_ts": 1796049121
+  "updated_at": "2026-12-01T08:37:10+0800",
+  "updated_ts": 1796085430
 }
