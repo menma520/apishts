@@ -1,10 +1,10 @@
 {
   "workspace": "web",
-  "domain": "https://api.trycloudflare.com",
-  "url": "https://api.trycloudflare.com",
-  "baseUrl": "https://api.trycloudflare.com",
+  "domain": "https://root-interested-bond-trusted.trycloudflare.com",
+  "url": "https://root-interested-bond-trusted.trycloudflare.com",
+  "baseUrl": "https://root-interested-bond-trusted.trycloudflare.com",
   "tunnel_type": "cloudflared-quick",
   "local_port": 8075,
-  "updated_at": "2026-12-01T12:27:23+0800",
-  "updated_ts": 1796099243
+  "updated_at": "2026-12-01T12:44:56+0800",
+  "updated_ts": 1796100296
 }
