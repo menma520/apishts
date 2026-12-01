@@ -1,10 +1,10 @@
 {
   "workspace": "web",
-  "domain": "https://root-interested-bond-trusted.trycloudflare.com",
-  "url": "https://root-interested-bond-trusted.trycloudflare.com",
-  "baseUrl": "https://root-interested-bond-trusted.trycloudflare.com",
+  "domain": "https://camp-purchase-potato-standing.trycloudflare.com",
+  "url": "https://camp-purchase-potato-standing.trycloudflare.com",
+  "baseUrl": "https://camp-purchase-potato-standing.trycloudflare.com",
   "tunnel_type": "cloudflared-quick",
   "local_port": 8075,
-  "updated_at": "2026-12-01T12:44:56+0800",
-  "updated_ts": 1796100296
+  "updated_at": "2026-12-01T22:30:09+0800",
+  "updated_ts": 1796135409
 }
