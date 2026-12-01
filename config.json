@@ -1,10 +1,10 @@
 {
   "workspace": "web",
-  "domain": "https://packet-pichunter-inn-dive.trycloudflare.com",
-  "url": "https://packet-pichunter-inn-dive.trycloudflare.com",
-  "baseUrl": "https://packet-pichunter-inn-dive.trycloudflare.com",
+  "domain": "https://api.trycloudflare.com",
+  "url": "https://api.trycloudflare.com",
+  "baseUrl": "https://api.trycloudflare.com",
   "tunnel_type": "cloudflared-quick",
   "local_port": 8075,
-  "updated_at": "2026-12-01T11:23:23+0800",
-  "updated_ts": 1796095403
+  "updated_at": "2026-12-01T12:27:20+0800",
+  "updated_ts": 1796099240
 }
