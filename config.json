@@ -1,10 +1,10 @@
 {
   "workspace": "web",
-  "domain": "https://attacks-facilities-consultants-exit.trycloudflare.com",
-  "url": "https://attacks-facilities-consultants-exit.trycloudflare.com",
-  "baseUrl": "https://attacks-facilities-consultants-exit.trycloudflare.com",
+  "domain": "https://levels-modification-stuffed-pork.trycloudflare.com",
+  "url": "https://levels-modification-stuffed-pork.trycloudflare.com",
+  "baseUrl": "https://levels-modification-stuffed-pork.trycloudflare.com",
   "tunnel_type": "cloudflared-quick",
   "local_port": 8075,
-  "updated_at": "2026-12-01T09:49:18+0800",
-  "updated_ts": 1796089758
+  "updated_at": "2026-12-01T10:17:40+0800",
+  "updated_ts": 1796091460
 }
