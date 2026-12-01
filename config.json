@@ -1,10 +1,10 @@
 {
   "workspace": "web",
-  "domain": "https://icq-amendments-seventh-physical.trycloudflare.com",
-  "url": "https://icq-amendments-seventh-physical.trycloudflare.com",
-  "baseUrl": "https://icq-amendments-seventh-physical.trycloudflare.com",
+  "domain": "https://hartford-weblog-permits-apartment.trycloudflare.com",
+  "url": "https://hartford-weblog-permits-apartment.trycloudflare.com",
+  "baseUrl": "https://hartford-weblog-permits-apartment.trycloudflare.com",
   "tunnel_type": "cloudflared-quick",
-  "local_port": 8073,
-  "updated_at": "2026-12-01T08:37:10+0800",
-  "updated_ts": 1796085430
+  "local_port": 8074,
+  "updated_at": "2026-12-01T09:24:55+0800",
+  "updated_ts": 1796088295
 }
