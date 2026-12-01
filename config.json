@@ -1,10 +1,10 @@
 {
   "workspace": "web",
-  "domain": "https://camp-purchase-potato-standing.trycloudflare.com",
-  "url": "https://camp-purchase-potato-standing.trycloudflare.com",
-  "baseUrl": "https://camp-purchase-potato-standing.trycloudflare.com",
+  "domain": "https://small-wages-seminars-come.trycloudflare.com",
+  "url": "https://small-wages-seminars-come.trycloudflare.com",
+  "baseUrl": "https://small-wages-seminars-come.trycloudflare.com",
   "tunnel_type": "cloudflared-quick",
   "local_port": 8075,
-  "updated_at": "2026-12-01T22:30:09+0800",
-  "updated_ts": 1796135409
+  "updated_at": "2026-12-01T23:42:24+0800",
+  "updated_ts": 1796139744
 }
