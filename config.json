@@ -1,13 +1,13 @@
 {
   "workspace": "web",
-  "domain": "https://scsi-discrete-snap-debug.trycloudflare.com",
-  "url": "https://scsi-discrete-snap-debug.trycloudflare.com",
-  "baseUrl": "https://scsi-discrete-snap-debug.trycloudflare.com",
+  "domain": "https://offset-deborah-floyd-fix.trycloudflare.com",
+  "url": "https://offset-deborah-floyd-fix.trycloudflare.com",
+  "baseUrl": "https://offset-deborah-floyd-fix.trycloudflare.com",
   "tunnel_type": "cloudflared-quick",
   "local_port": 8078,
-  "updated_at": "2026-12-04T04:25:15+0800",
-  "updated_ts": 1796329515,
+  "updated_at": "2026-12-04T04:42:15+0800",
+  "updated_ts": 1796330535,
   "baseUrls": [
-    "https://scsi-discrete-snap-debug.trycloudflare.com"
+    "https://offset-deborah-floyd-fix.trycloudflare.com"
   ]
 }
