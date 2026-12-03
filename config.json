@@ -1,10 +1,10 @@
 {
   "workspace": "web",
-  "domain": "https://washer-nancy-legislature-instructor.trycloudflare.com",
-  "url": "https://washer-nancy-legislature-instructor.trycloudflare.com",
-  "baseUrl": "https://washer-nancy-legislature-instructor.trycloudflare.com",
+  "domain": "https://assessment-watt-contain-excited.trycloudflare.com",
+  "url": "https://assessment-watt-contain-excited.trycloudflare.com",
+  "baseUrl": "https://assessment-watt-contain-excited.trycloudflare.com",
   "tunnel_type": "cloudflared-quick",
   "local_port": 8078,
-  "updated_at": "2026-12-03T23:29:34+0800",
-  "updated_ts": 1796311774
+  "updated_at": "2026-12-03T23:30:56+0800",
+  "updated_ts": 1796311856
 }
