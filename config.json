@@ -5,10 +5,9 @@
   "baseUrl": "https://vector-structural-restaurants-black.trycloudflare.com",
   "tunnel_type": "cloudflared-quick",
   "local_port": 8078,
-  "updated_at": "2026-12-04T01:15:52+0800",
-  "updated_ts": 1796318152,
+  "updated_at": "2026-12-03T17:28:29+0000",
+  "updated_ts": 1796318909,
   "baseUrls": [
-    "https://menma.j3.ink",
     "https://vector-structural-restaurants-black.trycloudflare.com"
   ]
 }
