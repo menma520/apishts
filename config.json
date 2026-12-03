@@ -1,13 +1,13 @@
 {
   "workspace": "web",
-  "domain": "https://vector-structural-restaurants-black.trycloudflare.com",
-  "url": "https://vector-structural-restaurants-black.trycloudflare.com",
-  "baseUrl": "https://vector-structural-restaurants-black.trycloudflare.com",
+  "domain": "https://scsi-discrete-snap-debug.trycloudflare.com",
+  "url": "https://scsi-discrete-snap-debug.trycloudflare.com",
+  "baseUrl": "https://scsi-discrete-snap-debug.trycloudflare.com",
   "tunnel_type": "cloudflared-quick",
   "local_port": 8078,
-  "updated_at": "2026-12-03T17:28:29+0000",
-  "updated_ts": 1796318909,
+  "updated_at": "2026-12-04T04:25:15+0800",
+  "updated_ts": 1796329515,
   "baseUrls": [
-    "https://vector-structural-restaurants-black.trycloudflare.com"
+    "https://scsi-discrete-snap-debug.trycloudflare.com"
   ]
 }
