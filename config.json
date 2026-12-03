@@ -1,10 +1,10 @@
 {
   "workspace": "web",
-  "domain": "https://small-wages-seminars-come.trycloudflare.com",
-  "url": "https://small-wages-seminars-come.trycloudflare.com",
-  "baseUrl": "https://small-wages-seminars-come.trycloudflare.com",
+  "domain": "https://verse-protect-replacing-cuts.trycloudflare.com",
+  "url": "https://verse-protect-replacing-cuts.trycloudflare.com",
+  "baseUrl": "https://verse-protect-replacing-cuts.trycloudflare.com",
   "tunnel_type": "cloudflared-quick",
-  "local_port": 8075,
-  "updated_at": "2026-12-01T23:42:24+0800",
-  "updated_ts": 1796139744
+  "local_port": 8078,
+  "updated_at": "2026-12-03T11:53:29+0800",
+  "updated_ts": 1796270009
 }
