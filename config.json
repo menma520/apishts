@@ -1,10 +1,10 @@
 {
   "workspace": "web",
-  "domain": "https://inclusive-televisions-wallace-away.trycloudflare.com",
-  "url": "https://inclusive-televisions-wallace-away.trycloudflare.com",
-  "baseUrl": "https://inclusive-televisions-wallace-away.trycloudflare.com",
+  "domain": "https://washer-nancy-legislature-instructor.trycloudflare.com",
+  "url": "https://washer-nancy-legislature-instructor.trycloudflare.com",
+  "baseUrl": "https://washer-nancy-legislature-instructor.trycloudflare.com",
   "tunnel_type": "cloudflared-quick",
   "local_port": 8078,
-  "updated_at": "2026-12-03T14:10:10+0800",
-  "updated_ts": 1796278210
+  "updated_at": "2026-12-03T23:29:34+0800",
+  "updated_ts": 1796311774
 }
