@@ -1,13 +1,13 @@
 {
   "workspace": "web",
-  "domain": "https://principles-open-wanting-aware.trycloudflare.com",
-  "url": "https://principles-open-wanting-aware.trycloudflare.com",
-  "baseUrl": "https://principles-open-wanting-aware.trycloudflare.com",
+  "domain": "https://api.trycloudflare.com",
+  "url": "https://api.trycloudflare.com",
+  "baseUrl": "https://api.trycloudflare.com",
   "tunnel_type": "cloudflared-quick",
   "local_port": 8078,
-  "updated_at": "2026-12-05T03:54:15+0800",
-  "updated_ts": 1796414055,
+  "updated_at": "2026-12-05T04:34:13+0800",
+  "updated_ts": 1796416453,
   "baseUrls": [
-    "https://principles-open-wanting-aware.trycloudflare.com"
+    "https://api.trycloudflare.com"
   ]
 }
