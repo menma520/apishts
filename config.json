@@ -1,13 +1,13 @@
 {
   "workspace": "web",
-  "domain": "https://reproductive-biol-brad-skins.trycloudflare.com",
-  "url": "https://reproductive-biol-brad-skins.trycloudflare.com",
-  "baseUrl": "https://reproductive-biol-brad-skins.trycloudflare.com",
+  "domain": "https://principles-open-wanting-aware.trycloudflare.com",
+  "url": "https://principles-open-wanting-aware.trycloudflare.com",
+  "baseUrl": "https://principles-open-wanting-aware.trycloudflare.com",
   "tunnel_type": "cloudflared-quick",
   "local_port": 8078,
-  "updated_at": "2026-12-05T00:12:49+0800",
-  "updated_ts": 1796400769,
+  "updated_at": "2026-12-05T03:54:13+0800",
+  "updated_ts": 1796414053,
   "baseUrls": [
-    "https://reproductive-biol-brad-skins.trycloudflare.com"
+    "https://principles-open-wanting-aware.trycloudflare.com"
   ]
 }
