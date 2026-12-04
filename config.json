@@ -1,13 +1,13 @@
 {
   "workspace": "web",
-  "domain": "https://powerful-load-relay-approximately.trycloudflare.com",
-  "url": "https://powerful-load-relay-approximately.trycloudflare.com",
-  "baseUrl": "https://powerful-load-relay-approximately.trycloudflare.com",
+  "domain": "https://reproductive-biol-brad-skins.trycloudflare.com",
+  "url": "https://reproductive-biol-brad-skins.trycloudflare.com",
+  "baseUrl": "https://reproductive-biol-brad-skins.trycloudflare.com",
   "tunnel_type": "cloudflared-quick",
   "local_port": 8078,
-  "updated_at": "2026-12-05T00:11:29+0800",
-  "updated_ts": 1796400689,
+  "updated_at": "2026-12-05T00:12:49+0800",
+  "updated_ts": 1796400769,
   "baseUrls": [
-    "https://powerful-load-relay-approximately.trycloudflare.com"
+    "https://reproductive-biol-brad-skins.trycloudflare.com"
   ]
 }
