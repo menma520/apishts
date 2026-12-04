@@ -1,13 +1,13 @@
 {
   "workspace": "web",
-  "domain": "https://bingo-directed-hosting-testing.trycloudflare.com",
-  "url": "https://bingo-directed-hosting-testing.trycloudflare.com",
-  "baseUrl": "https://bingo-directed-hosting-testing.trycloudflare.com",
+  "domain": "https://equation-celebrity-baths-cincinnati.trycloudflare.com",
+  "url": "https://equation-celebrity-baths-cincinnati.trycloudflare.com",
+  "baseUrl": "https://equation-celebrity-baths-cincinnati.trycloudflare.com",
   "tunnel_type": "cloudflared-quick",
   "local_port": 8078,
-  "updated_at": "2026-12-04T05:18:56+0800",
-  "updated_ts": 1796332736,
+  "updated_at": "2026-12-04T10:43:13+0800",
+  "updated_ts": 1796352193,
   "baseUrls": [
-    "https://bingo-directed-hosting-testing.trycloudflare.com"
+    "https://equation-celebrity-baths-cincinnati.trycloudflare.com"
   ]
 }
