@@ -1,13 +1,13 @@
 {
   "workspace": "web",
-  "domain": "https://api.trycloudflare.com",
-  "url": "https://api.trycloudflare.com",
-  "baseUrl": "https://api.trycloudflare.com",
+  "domain": "https://met-valium-sims-liabilities.trycloudflare.com",
+  "url": "https://met-valium-sims-liabilities.trycloudflare.com",
+  "baseUrl": "https://met-valium-sims-liabilities.trycloudflare.com",
   "tunnel_type": "cloudflared-quick",
   "local_port": 8078,
-  "updated_at": "2026-12-05T04:36:31+0800",
-  "updated_ts": 1796416591,
+  "updated_at": "2026-12-05T04:36:34+0800",
+  "updated_ts": 1796416594,
   "baseUrls": [
-    "https://api.trycloudflare.com"
+    "https://met-valium-sims-liabilities.trycloudflare.com"
   ]
 }
