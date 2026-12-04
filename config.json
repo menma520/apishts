@@ -1,13 +1,13 @@
 {
   "workspace": "web",
-  "domain": "https://merchandise-foto-disciplines-madrid.trycloudflare.com",
-  "url": "https://merchandise-foto-disciplines-madrid.trycloudflare.com",
-  "baseUrl": "https://merchandise-foto-disciplines-madrid.trycloudflare.com",
+  "domain": "https://powerful-load-relay-approximately.trycloudflare.com",
+  "url": "https://powerful-load-relay-approximately.trycloudflare.com",
+  "baseUrl": "https://powerful-load-relay-approximately.trycloudflare.com",
   "tunnel_type": "cloudflared-quick",
   "local_port": 8078,
-  "updated_at": "2026-12-04T16:36:41+0800",
-  "updated_ts": 1796373401,
+  "updated_at": "2026-12-05T00:11:29+0800",
+  "updated_ts": 1796400689,
   "baseUrls": [
-    "https://merchandise-foto-disciplines-madrid.trycloudflare.com"
+    "https://powerful-load-relay-approximately.trycloudflare.com"
   ]
 }
