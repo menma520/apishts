@@ -1,13 +1,13 @@
 {
   "workspace": "web",
-  "domain": "https://equation-celebrity-baths-cincinnati.trycloudflare.com",
-  "url": "https://equation-celebrity-baths-cincinnati.trycloudflare.com",
-  "baseUrl": "https://equation-celebrity-baths-cincinnati.trycloudflare.com",
+  "domain": "https://merchandise-foto-disciplines-madrid.trycloudflare.com",
+  "url": "https://merchandise-foto-disciplines-madrid.trycloudflare.com",
+  "baseUrl": "https://merchandise-foto-disciplines-madrid.trycloudflare.com",
   "tunnel_type": "cloudflared-quick",
   "local_port": 8078,
-  "updated_at": "2026-12-04T10:43:13+0800",
-  "updated_ts": 1796352193,
+  "updated_at": "2026-12-04T16:36:41+0800",
+  "updated_ts": 1796373401,
   "baseUrls": [
-    "https://equation-celebrity-baths-cincinnati.trycloudflare.com"
+    "https://merchandise-foto-disciplines-madrid.trycloudflare.com"
   ]
 }
