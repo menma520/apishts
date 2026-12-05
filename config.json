@@ -1,13 +1,13 @@
 {
   "workspace": "web",
-  "domain": "https://destination-cedar-posters-house.trycloudflare.com",
-  "url": "https://destination-cedar-posters-house.trycloudflare.com",
-  "baseUrl": "https://destination-cedar-posters-house.trycloudflare.com",
+  "domain": "https://proved-builder-transmitted-normal.trycloudflare.com",
+  "url": "https://proved-builder-transmitted-normal.trycloudflare.com",
+  "baseUrl": "https://proved-builder-transmitted-normal.trycloudflare.com",
   "tunnel_type": "cloudflared-quick",
   "local_port": 8079,
-  "updated_at": "2026-12-05T08:22:22+0800",
-  "updated_ts": 1796430142,
+  "updated_at": "2026-12-05T09:41:28+0800",
+  "updated_ts": 1796434888,
   "baseUrls": [
-    "https://destination-cedar-posters-house.trycloudflare.com"
+    "https://proved-builder-transmitted-normal.trycloudflare.com"
   ]
 }
