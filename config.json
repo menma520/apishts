@@ -1,13 +1,13 @@
 {
   "workspace": "web",
-  "domain": "https://stanley-lesser-selections-abstracts.trycloudflare.com",
-  "url": "https://stanley-lesser-selections-abstracts.trycloudflare.com",
-  "baseUrl": "https://stanley-lesser-selections-abstracts.trycloudflare.com",
+  "domain": "https://downtown-kidney-brad-wrote.trycloudflare.com",
+  "url": "https://downtown-kidney-brad-wrote.trycloudflare.com",
+  "baseUrl": "https://downtown-kidney-brad-wrote.trycloudflare.com",
   "tunnel_type": "cloudflared-quick",
   "local_port": 8079,
-  "updated_at": "2026-12-05T10:49:14+0800",
-  "updated_ts": 1796438954,
+  "updated_at": "2026-12-05T14:11:50+0800",
+  "updated_ts": 1796451110,
   "baseUrls": [
-    "https://stanley-lesser-selections-abstracts.trycloudflare.com"
+    "https://downtown-kidney-brad-wrote.trycloudflare.com"
   ]
 }
