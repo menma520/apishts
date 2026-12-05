@@ -1,13 +1,13 @@
 {
   "workspace": "web",
-  "domain": "https://documented-computed-olympics-predictions.trycloudflare.com",
-  "url": "https://documented-computed-olympics-predictions.trycloudflare.com",
-  "baseUrl": "https://documented-computed-olympics-predictions.trycloudflare.com",
+  "domain": "https://destination-cedar-posters-house.trycloudflare.com",
+  "url": "https://destination-cedar-posters-house.trycloudflare.com",
+  "baseUrl": "https://destination-cedar-posters-house.trycloudflare.com",
   "tunnel_type": "cloudflared-quick",
   "local_port": 8079,
-  "updated_at": "2026-12-05T08:17:49+0800",
-  "updated_ts": 1796429869,
+  "updated_at": "2026-12-05T08:22:22+0800",
+  "updated_ts": 1796430142,
   "baseUrls": [
-    "https://documented-computed-olympics-predictions.trycloudflare.com"
+    "https://destination-cedar-posters-house.trycloudflare.com"
   ]
 }
