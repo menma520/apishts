@@ -1,13 +1,13 @@
 {
   "workspace": "web",
-  "domain": "https://met-valium-sims-liabilities.trycloudflare.com",
-  "url": "https://met-valium-sims-liabilities.trycloudflare.com",
-  "baseUrl": "https://met-valium-sims-liabilities.trycloudflare.com",
+  "domain": "https://documented-computed-olympics-predictions.trycloudflare.com",
+  "url": "https://documented-computed-olympics-predictions.trycloudflare.com",
+  "baseUrl": "https://documented-computed-olympics-predictions.trycloudflare.com",
   "tunnel_type": "cloudflared-quick",
-  "local_port": 8078,
-  "updated_at": "2026-12-05T04:36:34+0800",
-  "updated_ts": 1796416594,
+  "local_port": 8079,
+  "updated_at": "2026-12-05T08:17:49+0800",
+  "updated_ts": 1796429869,
   "baseUrls": [
-    "https://met-valium-sims-liabilities.trycloudflare.com"
+    "https://documented-computed-olympics-predictions.trycloudflare.com"
   ]
 }
