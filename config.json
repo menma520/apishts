@@ -1,13 +1,13 @@
 {
   "workspace": "web",
-  "domain": "https://downtown-kidney-brad-wrote.trycloudflare.com",
-  "url": "https://downtown-kidney-brad-wrote.trycloudflare.com",
-  "baseUrl": "https://downtown-kidney-brad-wrote.trycloudflare.com",
+  "domain": "https://scotia-epson-franklin-shakespeare.trycloudflare.com",
+  "url": "https://scotia-epson-franklin-shakespeare.trycloudflare.com",
+  "baseUrl": "https://scotia-epson-franklin-shakespeare.trycloudflare.com",
   "tunnel_type": "cloudflared-quick",
   "local_port": 8079,
-  "updated_at": "2026-12-05T14:11:50+0800",
-  "updated_ts": 1796451110,
+  "updated_at": "2026-12-05T14:12:15+0800",
+  "updated_ts": 1796451135,
   "baseUrls": [
-    "https://downtown-kidney-brad-wrote.trycloudflare.com"
+    "https://scotia-epson-franklin-shakespeare.trycloudflare.com"
   ]
 }
