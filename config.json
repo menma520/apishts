@@ -5,8 +5,8 @@
   "baseUrl": "https://api.trycloudflare.com",
   "tunnel_type": "cloudflared-quick",
   "local_port": 8078,
-  "updated_at": "2026-12-07T15:15:42+0800",
-  "updated_ts": 1796627742,
+  "updated_at": "2026-12-07T15:16:10+0800",
+  "updated_ts": 1796627770,
   "baseUrls": [
     "https://api.trycloudflare.com"
   ]
