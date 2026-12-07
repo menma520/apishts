@@ -1,13 +1,13 @@
 {
   "workspace": "web",
-  "domain": "https://verse-greatly-infections-islamic.trycloudflare.com",
-  "url": "https://verse-greatly-infections-islamic.trycloudflare.com",
-  "baseUrl": "https://verse-greatly-infections-islamic.trycloudflare.com",
+  "domain": "https://api.trycloudflare.com",
+  "url": "https://api.trycloudflare.com",
+  "baseUrl": "https://api.trycloudflare.com",
   "tunnel_type": "cloudflared-quick",
   "local_port": 8078,
-  "updated_at": "2026-12-07T13:15:37+0800",
-  "updated_ts": 1796620537,
+  "updated_at": "2026-12-07T15:14:29+0800",
+  "updated_ts": 1796627669,
   "baseUrls": [
-    "https://verse-greatly-infections-islamic.trycloudflare.com"
+    "https://api.trycloudflare.com"
   ]
 }
