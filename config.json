@@ -1,13 +1,13 @@
 {
   "workspace": "web",
-  "domain": "https://percentage-regard-postal-introduced.trycloudflare.com",
-  "url": "https://percentage-regard-postal-introduced.trycloudflare.com",
-  "baseUrl": "https://percentage-regard-postal-introduced.trycloudflare.com",
+  "domain": "https://api.trycloudflare.com",
+  "url": "https://api.trycloudflare.com",
+  "baseUrl": "https://api.trycloudflare.com",
   "tunnel_type": "cloudflared-quick",
   "local_port": 8078,
-  "updated_at": "2026-12-07T15:20:15+0800",
-  "updated_ts": 1796628015,
+  "updated_at": "2026-12-07T16:22:10+0800",
+  "updated_ts": 1796631730,
   "baseUrls": [
-    "https://percentage-regard-postal-introduced.trycloudflare.com"
+    "https://api.trycloudflare.com"
   ]
 }
