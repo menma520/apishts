@@ -1,13 +1,13 @@
 {
   "workspace": "web",
-  "domain": "https://api.trycloudflare.com",
-  "url": "https://api.trycloudflare.com",
-  "baseUrl": "https://api.trycloudflare.com",
+  "domain": "https://blocks-opposite-frontier-ons.trycloudflare.com",
+  "url": "https://blocks-opposite-frontier-ons.trycloudflare.com",
+  "baseUrl": "https://blocks-opposite-frontier-ons.trycloudflare.com",
   "tunnel_type": "cloudflared-quick",
   "local_port": 8078,
-  "updated_at": "2026-12-07T16:22:37+0800",
-  "updated_ts": 1796631757,
+  "updated_at": "2026-12-07T16:22:57+0800",
+  "updated_ts": 1796631777,
   "baseUrls": [
-    "https://api.trycloudflare.com"
+    "https://blocks-opposite-frontier-ons.trycloudflare.com"
   ]
 }
