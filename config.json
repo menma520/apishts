@@ -1,13 +1,13 @@
 {
   "workspace": "web",
-  "domain": "https://scotia-epson-franklin-shakespeare.trycloudflare.com",
-  "url": "https://scotia-epson-franklin-shakespeare.trycloudflare.com",
-  "baseUrl": "https://scotia-epson-franklin-shakespeare.trycloudflare.com",
+  "domain": "https://motorola-shape-performing-factory.trycloudflare.com",
+  "url": "https://motorola-shape-performing-factory.trycloudflare.com",
+  "baseUrl": "https://motorola-shape-performing-factory.trycloudflare.com",
   "tunnel_type": "cloudflared-quick",
-  "local_port": 8079,
-  "updated_at": "2026-12-05T14:12:15+0800",
-  "updated_ts": 1796451135,
+  "local_port": 8078,
+  "updated_at": "2026-12-07T12:06:10+0800",
+  "updated_ts": 1796616370,
   "baseUrls": [
-    "https://scotia-epson-franklin-shakespeare.trycloudflare.com"
+    "https://motorola-shape-performing-factory.trycloudflare.com"
   ]
 }
