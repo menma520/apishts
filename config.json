@@ -1,13 +1,13 @@
 {
   "workspace": "web",
-  "domain": "https://motorola-shape-performing-factory.trycloudflare.com",
-  "url": "https://motorola-shape-performing-factory.trycloudflare.com",
-  "baseUrl": "https://motorola-shape-performing-factory.trycloudflare.com",
+  "domain": "https://verse-greatly-infections-islamic.trycloudflare.com",
+  "url": "https://verse-greatly-infections-islamic.trycloudflare.com",
+  "baseUrl": "https://verse-greatly-infections-islamic.trycloudflare.com",
   "tunnel_type": "cloudflared-quick",
   "local_port": 8078,
-  "updated_at": "2026-12-07T12:06:10+0800",
-  "updated_ts": 1796616370,
+  "updated_at": "2026-12-07T13:15:37+0800",
+  "updated_ts": 1796620537,
   "baseUrls": [
-    "https://motorola-shape-performing-factory.trycloudflare.com"
+    "https://verse-greatly-infections-islamic.trycloudflare.com"
   ]
 }
