@@ -1,13 +1,13 @@
 {
   "workspace": "web",
-  "domain": "https://translation-sleeps-dense-general.trycloudflare.com",
-  "url": "https://translation-sleeps-dense-general.trycloudflare.com",
-  "baseUrl": "https://translation-sleeps-dense-general.trycloudflare.com",
+  "domain": "https://api.trycloudflare.com",
+  "url": "https://api.trycloudflare.com",
+  "baseUrl": "https://api.trycloudflare.com",
   "tunnel_type": "cloudflared-quick",
   "local_port": 8078,
-  "updated_at": "2026-12-07T15:18:15+0800",
-  "updated_ts": 1796627895,
+  "updated_at": "2026-12-07T15:18:47+0800",
+  "updated_ts": 1796627927,
   "baseUrls": [
-    "https://translation-sleeps-dense-general.trycloudflare.com"
+    "https://api.trycloudflare.com"
   ]
 }
