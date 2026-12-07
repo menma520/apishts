@@ -1,13 +1,13 @@
 {
   "workspace": "web",
-  "domain": "https://api.trycloudflare.com",
-  "url": "https://api.trycloudflare.com",
-  "baseUrl": "https://api.trycloudflare.com",
+  "domain": "https://texts-groundwater-dam-wireless.trycloudflare.com",
+  "url": "https://texts-groundwater-dam-wireless.trycloudflare.com",
+  "baseUrl": "https://texts-groundwater-dam-wireless.trycloudflare.com",
   "tunnel_type": "cloudflared-quick",
   "local_port": 8078,
-  "updated_at": "2026-12-07T15:16:10+0800",
-  "updated_ts": 1796627770,
+  "updated_at": "2026-12-07T15:16:31+0800",
+  "updated_ts": 1796627791,
   "baseUrls": [
-    "https://api.trycloudflare.com"
+    "https://texts-groundwater-dam-wireless.trycloudflare.com"
   ]
 }
