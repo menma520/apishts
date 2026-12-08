@@ -1,13 +1,13 @@
 {
   "workspace": "web",
-  "domain": "https://blocks-opposite-frontier-ons.trycloudflare.com",
-  "url": "https://blocks-opposite-frontier-ons.trycloudflare.com",
-  "baseUrl": "https://blocks-opposite-frontier-ons.trycloudflare.com",
+  "domain": "https://moving-specialists-backup-offered.trycloudflare.com",
+  "url": "https://moving-specialists-backup-offered.trycloudflare.com",
+  "baseUrl": "https://moving-specialists-backup-offered.trycloudflare.com",
   "tunnel_type": "cloudflared-quick",
   "local_port": 8078,
-  "updated_at": "2026-12-07T16:22:57+0800",
-  "updated_ts": 1796631777,
+  "updated_at": "2026-12-08T11:40:12+0800",
+  "updated_ts": 1796701212,
   "baseUrls": [
-    "https://blocks-opposite-frontier-ons.trycloudflare.com"
+    "https://moving-specialists-backup-offered.trycloudflare.com"
   ]
 }
