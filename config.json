@@ -1,13 +1,13 @@
 {
   "workspace": "web",
-  "domain": "https://moving-specialists-backup-offered.trycloudflare.com",
-  "url": "https://moving-specialists-backup-offered.trycloudflare.com",
-  "baseUrl": "https://moving-specialists-backup-offered.trycloudflare.com",
+  "domain": "https://liverpool-bidding-crowd-parts.trycloudflare.com",
+  "url": "https://liverpool-bidding-crowd-parts.trycloudflare.com",
+  "baseUrl": "https://liverpool-bidding-crowd-parts.trycloudflare.com",
   "tunnel_type": "cloudflared-quick",
   "local_port": 8078,
-  "updated_at": "2026-12-08T11:40:12+0800",
-  "updated_ts": 1796701212,
+  "updated_at": "2026-12-10T20:53:05+0800",
+  "updated_ts": 1796907185,
   "baseUrls": [
-    "https://moving-specialists-backup-offered.trycloudflare.com"
+    "https://liverpool-bidding-crowd-parts.trycloudflare.com"
   ]
 }
