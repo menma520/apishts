@@ -1,13 +1,13 @@
 {
   "workspace": "web",
-  "domain": "https://voters-reader-rendering-makers.trycloudflare.com",
-  "url": "https://voters-reader-rendering-makers.trycloudflare.com",
-  "baseUrl": "https://voters-reader-rendering-makers.trycloudflare.com",
+  "domain": "https://computed-bracelets-makers-phones.trycloudflare.com",
+  "url": "https://computed-bracelets-makers-phones.trycloudflare.com",
+  "baseUrl": "https://computed-bracelets-makers-phones.trycloudflare.com",
   "tunnel_type": "cloudflared-quick",
   "local_port": 8064,
-  "updated_at": "2026-12-12T01:01:54+0800",
-  "updated_ts": 1797008514,
+  "updated_at": "2026-12-12T01:06:21+0800",
+  "updated_ts": 1797008781,
   "baseUrls": [
-    "https://voters-reader-rendering-makers.trycloudflare.com"
+    "https://computed-bracelets-makers-phones.trycloudflare.com"
   ]
 }
