@@ -1,13 +1,13 @@
 {
   "workspace": "web",
-  "domain": "https://computed-bracelets-makers-phones.trycloudflare.com",
-  "url": "https://computed-bracelets-makers-phones.trycloudflare.com",
-  "baseUrl": "https://computed-bracelets-makers-phones.trycloudflare.com",
+  "domain": "https://spec-palace-closed-exclude.trycloudflare.com",
+  "url": "https://spec-palace-closed-exclude.trycloudflare.com",
+  "baseUrl": "https://spec-palace-closed-exclude.trycloudflare.com",
   "tunnel_type": "cloudflared-quick",
   "local_port": 8064,
-  "updated_at": "2026-12-12T01:08:07+0800",
-  "updated_ts": 1797008887,
+  "updated_at": "2026-12-12T01:08:20+0800",
+  "updated_ts": 1797008900,
   "baseUrls": [
-    "https://computed-bracelets-makers-phones.trycloudflare.com"
+    "https://spec-palace-closed-exclude.trycloudflare.com"
   ]
 }
