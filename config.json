@@ -1,13 +1,13 @@
 {
   "workspace": "web",
-  "domain": "https://liverpool-bidding-crowd-parts.trycloudflare.com",
-  "url": "https://liverpool-bidding-crowd-parts.trycloudflare.com",
-  "baseUrl": "https://liverpool-bidding-crowd-parts.trycloudflare.com",
+  "domain": "https://addresses-enzyme-cliff-million.trycloudflare.com",
+  "url": "https://addresses-enzyme-cliff-million.trycloudflare.com",
+  "baseUrl": "https://addresses-enzyme-cliff-million.trycloudflare.com",
   "tunnel_type": "cloudflared-quick",
-  "local_port": 8078,
-  "updated_at": "2026-12-10T20:53:05+0800",
-  "updated_ts": 1796907185,
+  "local_port": 8064,
+  "updated_at": "2026-12-12T00:59:44+0800",
+  "updated_ts": 1797008384,
   "baseUrls": [
-    "https://liverpool-bidding-crowd-parts.trycloudflare.com"
+    "https://addresses-enzyme-cliff-million.trycloudflare.com"
   ]
 }
