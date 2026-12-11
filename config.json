@@ -1,13 +1,13 @@
 {
   "workspace": "web",
-  "domain": "https://developments-earl-allows-positive.trycloudflare.com",
-  "url": "https://developments-earl-allows-positive.trycloudflare.com",
-  "baseUrl": "https://developments-earl-allows-positive.trycloudflare.com",
+  "domain": "https://only-vertical-afterwards-programmer.trycloudflare.com",
+  "url": "https://only-vertical-afterwards-programmer.trycloudflare.com",
+  "baseUrl": "https://only-vertical-afterwards-programmer.trycloudflare.com",
   "tunnel_type": "cloudflared-quick",
   "local_port": 8064,
-  "updated_at": "2026-12-12T01:30:36+0800",
-  "updated_ts": 1797010236,
+  "updated_at": "2026-12-12T01:40:00+0800",
+  "updated_ts": 1797010800,
   "baseUrls": [
-    "https://developments-earl-allows-positive.trycloudflare.com"
+    "https://only-vertical-afterwards-programmer.trycloudflare.com"
   ]
 }
