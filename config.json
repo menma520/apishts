@@ -1,13 +1,13 @@
 {
   "workspace": "web",
-  "domain": "https://addresses-enzyme-cliff-million.trycloudflare.com",
-  "url": "https://addresses-enzyme-cliff-million.trycloudflare.com",
-  "baseUrl": "https://addresses-enzyme-cliff-million.trycloudflare.com",
+  "domain": "https://voters-reader-rendering-makers.trycloudflare.com",
+  "url": "https://voters-reader-rendering-makers.trycloudflare.com",
+  "baseUrl": "https://voters-reader-rendering-makers.trycloudflare.com",
   "tunnel_type": "cloudflared-quick",
   "local_port": 8064,
-  "updated_at": "2026-12-12T00:59:44+0800",
-  "updated_ts": 1797008384,
+  "updated_at": "2026-12-12T01:01:54+0800",
+  "updated_ts": 1797008514,
   "baseUrls": [
-    "https://addresses-enzyme-cliff-million.trycloudflare.com"
+    "https://voters-reader-rendering-makers.trycloudflare.com"
   ]
 }
