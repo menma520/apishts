@@ -1,13 +1,13 @@
 {
   "workspace": "web",
-  "domain": "https://only-vertical-afterwards-programmer.trycloudflare.com",
-  "url": "https://only-vertical-afterwards-programmer.trycloudflare.com",
-  "baseUrl": "https://only-vertical-afterwards-programmer.trycloudflare.com",
+  "domain": "https://cycling-trace-genesis-button.trycloudflare.com",
+  "url": "https://cycling-trace-genesis-button.trycloudflare.com",
+  "baseUrl": "https://cycling-trace-genesis-button.trycloudflare.com",
   "tunnel_type": "cloudflared-quick",
   "local_port": 8064,
-  "updated_at": "2026-12-12T01:40:00+0800",
-  "updated_ts": 1797010800,
+  "updated_at": "2026-12-12T01:44:23+0800",
+  "updated_ts": 1797011063,
   "baseUrls": [
-    "https://only-vertical-afterwards-programmer.trycloudflare.com"
+    "https://cycling-trace-genesis-button.trycloudflare.com"
   ]
 }
