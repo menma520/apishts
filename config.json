@@ -1,13 +1,13 @@
 {
   "workspace": "web",
-  "domain": "https://spec-palace-closed-exclude.trycloudflare.com",
-  "url": "https://spec-palace-closed-exclude.trycloudflare.com",
-  "baseUrl": "https://spec-palace-closed-exclude.trycloudflare.com",
+  "domain": "https://olympic-generation-millennium-chamber.trycloudflare.com",
+  "url": "https://olympic-generation-millennium-chamber.trycloudflare.com",
+  "baseUrl": "https://olympic-generation-millennium-chamber.trycloudflare.com",
   "tunnel_type": "cloudflared-quick",
   "local_port": 8064,
-  "updated_at": "2026-12-12T01:14:35+0800",
-  "updated_ts": 1797009275,
+  "updated_at": "2026-12-12T01:22:18+0800",
+  "updated_ts": 1797009738,
   "baseUrls": [
-    "https://spec-palace-closed-exclude.trycloudflare.com"
+    "https://olympic-generation-millennium-chamber.trycloudflare.com"
   ]
 }
